@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>
+            Zoo Page
+        </title>
+
+        <style>
+
+            .title{
+                color:rgb(68, 255, 0);
+                font-size:30px;
+                
+                
+            }
+
+            .container{
+                margin:50px;
+                text-align:center;
+            }
+
+            .s{
+                color:aqua;
+                font-size:20px;
+                border:4px solid rgb(47, 255, 0);
+                margin:10px;
+                
+            }
+
+            button{
+                color:rgb(240, 238, 243);
+                background-color: rgb(165, 104, 42);
+                font-size:20px;
+                margin-left:260px;
+            }
+
+
+        </style>
+
+    </head>
+
+    <body style="background:linear-gradient(rgba(232, 110, 10, 0.908), rgba(255, 197, 7, 0.958))">
+
+        <div class="container" id="container">
+            <span class="title">The Orbistro Zoo</span><br><br>
+
+            <span id="s1" class="s"></span><br><br>
+            <span id="s2" class="s"></span><br><br>
+            <span id="s3" class="s"></span><br><br>
+            <span id="s4" class="s"></span><br><br>
+
+        </div><br>
+
+        
+
+        <script>
+
+
+            function open_zoo(){
+                document.getElementById("s1").innerHTML="Zebra - 17";
+                document.getElementById("s2").innerHTML="Tiger - 27";
+                document.getElementById("s3").innerHTML="Elephant - 32";
+                document.getElementById("s4").innerHTML="Peacock - 14";
+                document.getElementById("container").style.backgroundColor="rgba(3, 19, 239, 0.93), rgba(5, 176, 238, 0.925)";
+
+            }
+
+        </script>
+
+        <button onclick="open_zoo()">Open Zoo!</button><br><br>
+
+
+    </body>
+
+</html>
